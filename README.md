@@ -538,7 +538,7 @@ with at least seven rows to spare, and is at most 14 rows high. The capacity vie
 | Health | `ONLINE`, or in red `DEGRADED`, `FAULTED`, `SUSPENDED` and so on. |
 | Scrub or resilver | While one runs: its percentage, current rate and estimated time left (or `paused`). After one has finished with errors: `scrub N errors` in red. |
 | Capacity gauge and `%` | Allocated space as a share of the pool's size, rounded down as `zpool list` rounds it. |
-| `75.5T / 124T` | Allocated and total size. Both are **raw**: parity included, as `zpool list` counts them, so a raidz pool's figures are larger than the usable space `zfs list` reports. |
+| `513G / 1.39T` | Allocated and total size. Both are **raw**: parity included, as `zpool list` counts them, so a raidz pool's figures are larger than the usable space `zfs list` reports. |
 | `frag` | Free-space fragmentation, as `zpool list` reports it. |
 
 ### Rows (5)
