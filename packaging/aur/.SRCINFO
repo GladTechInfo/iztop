@@ -1,6 +1,6 @@
 pkgbase = iztop
 	pkgdesc = Terminal ZFS pool I/O monitor: per-vdev operations, bandwidth, latency, disk busy, health and scrub progress
-	pkgver = 0.3.3
+	pkgver = 0.3.4
 	pkgrel = 1
 	url = https://github.com/GladTechInfo/iztop
 	arch = x86_64
@@ -10,7 +10,7 @@ pkgbase = iztop
 	depends = glibc
 	optdepends = zfs-utils: the zpool command iztop reads its figures from
 	options = !debug
-	source = iztop-0.3.3.tar.gz::https://github.com/GladTechInfo/iztop/archive/refs/tags/v0.3.3.tar.gz
-	sha256sums = 3fd166ddf825a5baae0af6b20715dc20492111c39592d767fbf24d0b695e48da
+	source = iztop-0.3.4.tar.gz::https://github.com/GladTechInfo/iztop/archive/refs/tags/v0.3.4.tar.gz
+	sha256sums = d3f56a3d103c2a1e4b336e2318e1cfe8390bd82c349075f08efb8e7be005cb38
 
 pkgname = iztop
