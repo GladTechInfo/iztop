@@ -12,7 +12,7 @@ disk is, pool health and error counters, capacity, fragmentation, and scrub or r
 It is the storage companion to [igtop](https://github.com/GladTechInfo/igtop) (GPUs) and
 [istop](https://github.com/GladTechInfo/istop) (the whole system), and shares their look.
 
-![iztop monitoring four ZFS pools under load, 30 seconds at twice real speed](docs/images/iztop-live.gif)
+![iztop monitoring four ZFS pools during a mixed NVMe read/write workload, 30 seconds at twice real speed](docs/images/iztop-live.gif)
 
 ## Contents
 
@@ -87,10 +87,10 @@ second view of how full each pool and vdev is.
 
 ## 3. Screenshots
 
-All screenshots are genuine captures of iztop on a Proxmox VE host with four pools, under a minute
-of test reads and writes on every pool. To keep the host private, its name, pool names and disk
-serial numbers were replaced character for character after capture (the host appears as `nas01`);
-every figure, colour and layout is as iztop drew it.
+These captures show iztop 0.3.4 on a four-pool Proxmox VE host. A rate-limited workload
+read and wrote a temporary file on the NVMe pool (`FastPool` in the captures). The other pools
+show their normal activity. The host uses the name `demo`, and pool names and disk serial
+numbers are anonymised. The graphs and figures are the values iztop displayed.
 
 **Four pools with each area numbered** — explained in
 [Understanding the Interface](#8-understanding-the-interface).
